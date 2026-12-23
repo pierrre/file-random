@@ -6,8 +6,8 @@ github.com/pierrre/errors v0.19.1 h1:9QZ78WZEFP8l6dgOnnSgAcHbPcmiBMCTeAZxlaAS2M8
 github.com/pierrre/errors v0.19.1/go.mod h1:ufciOLVRaFd8VgRIltrUMyyOxi8z03clkDoAClddVb8=
 github.com/pierrre/go-libs v0.41.7 h1:nDuP1ucKhyjBIv5/MpoNdjBjpuw4sHV70DXoiCnRJzg=
 github.com/pierrre/go-libs v0.41.7/go.mod h1:e+4GkK/u3p8K9tVPbSBMSKSNMjP0B1cvyhxpDy/Kg4A=
-github.com/pierrre/pretty v0.26.9 h1:CfTsd706wLY6U8T2xlwZLMJ/f2wKwsrrkALHRijSHPI=
-github.com/pierrre/pretty v0.26.9/go.mod h1:X4gZpzuQAIB/ZnBGm45LNVF2/enuXJuyMu56uMG9a6Q=
+github.com/pierrre/pretty v0.27.0 h1:NMNXuvPn/7ulLu3ZKMWo3ySjSe1M8czH+p/rpwTEeC8=
+github.com/pierrre/pretty v0.27.0/go.mod h1:FcLfDpoRaLLJ+/0U+TFs4Dw2h2Jar7OxLI+MvJzaUjU=
 github.com/pkg/browser v0.0.0-20240102092130-5ac0b6a4141c h1:+mdjkGKdHQG3305AYmdv1U2eRNDiU2ErMBj1gwrq8eQ=
 github.com/pkg/browser v0.0.0-20240102092130-5ac0b6a4141c/go.mod h1:7rwL4CYBLnjLxUqIJNnCWiEdr3bn6IUYi15bNlnbCCU=
 golang.org/x/sys v0.1.0/go.mod h1:oPkhp1MJrh7nUepCBck5+mAzfO9JrbApNNgaTdGDITg=
